@@ -116,12 +116,12 @@ button {
 
 .hero-image {
   /* Marcador local. Sustituye por tu foto: url("../img/hero-football.jpg") center 35% / cover no-repeat */
-  background: url("../img/_MG_8658.jpg") center / cover no-repeat;
+  background: url("../img/general/fondoprincipal.jpg") center / cover no-repeat;
   transform: scale(1.01);
 }
 
 .hero-image::after {
-  content: "TU FOTOGRAFÍA PRINCIPAL";
+  content: "";
   position: absolute; 
   top: 48%; 
   left: 50%; 
@@ -344,15 +344,15 @@ grid-row: span 2;
 }
 
 .image-sport::before {
-  background: url("../img/Futbolista\ bajo\ luces\ del\ estadio.jpg") center / cover no-repeat;
+  background: url("../img/Deportes/en\ el\ corazon\ del\ juego\ .jpg") center / cover no-repeat;
 }
 
 .image-cars::before {
-  background: url("../img/IMG_5705.jpg") center / contain no-repeat;
+  background: url("../img/coches/IMG_5705.jpg") center / contain no-repeat;
 }
 
 .image-portrait::before {
-  background: url("../img/P9130048.JPG") center / contain no-repeat;
+  background: url("../img/retrato/modelo\ saioa5.jpg") center / contain no-repeat;
 }
 
 .project-image::after { 
