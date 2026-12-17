@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101010">
+  <title>Hablemos — aantii.jpg</title>
+  <link rel="stylesheet" href="/css/styles.css">
+  <link rel="stylesheet" href="/css/contacto.css">
+  <script src="/js/contacto.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <a class="wordmark" href="index.html" aria-label="aantii.jpg, inicio">aantii<span>.jpg</span></a>
+    <nav class="main-nav" aria-label="Navegación principal">
+      <a href="index.html#trabajo">Trabajo</a>
+      <a href="index.html#sobre-mi">Sobre mí</a>
+      <div class="nav-dropdown">
+        <button class="nav-dropdown-button" type="button" aria-expanded="false">Galerías <span aria-hidden="true">⌄</span></button>
+        <div class="nav-dropdown-menu">
+          <a href="deporte.html">Deporte</a>
+          <a href="automocion.html">Automoción</a>
+          <a href="retrato.html">Retrato</a>
+        </div>
+      </div>
+      <a class="nav-contact" href="contacto.html" aria-current="page">Hablemos <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main id="contenido" class="contact-page">
+    <section class="contact-intro">
+      <p class="eyebrow">NUEVOS PROYECTOS · BIZKAIA, ESPAÑA</p>
+      <h1>Hagamos algo<br><em>que merezca</em><br>quedarse.</h1>
+      <p class="contact-lead">¿Tienes una sesión en mente? Cuéntame qué necesitas y hablamos. Estoy abierto a proyectos deportivos, automoción, retrato y nuevas ideas.</p>
+    </section>
+
+    <section class="contact-layout" aria-labelledby="form-title">
+      <div class="contact-side">
+        <p class="eyebrow">01 / CUÉNTAME</p>
+        <h2 id="form-title">Solicita tu sesión.</h2>
+        <p>Rellena los datos y me pondré en contacto contigo para concretar los detalles.</p>
+        <div class="contact-note"><span class="contact-dot" aria-hidden="true"></span><span>Proyectos y sesiones en Bizkaia y alrededores.</span></div>
+      </div>
+
+      <form id="session-form" class="session-form">
+        <div class="form-grid">
+          <label class="form-field"><span>Nombre completo *</span><input name="nombre" autocomplete="name" placeholder="Tu nombre" required maxlength="100"></label>
+          <label class="form-field"><span>Correo electrónico *</span><input name="email" type="email" autocomplete="email" placeholder="tu@email.com" required maxlength="150"></label>
+          <label class="form-field"><span>Teléfono (opcional)</span><input name="telefono" type="tel" autocomplete="tel" placeholder="+34 600 000 000" maxlength="30"></label>
+          <label class="form-field"><span>Tipo de sesión *</span>
+            <select name="tipo_sesion" required>
+              <option value="" selected disabled>Selecciona una categoría</option>
+              <option>Fotografía deportiva</option><option>Automoción</option><option>Retrato</option><option>Otra / colaboración</option>
+            </select>
+          </label>
+          <label class="form-field"><span>Fecha aproximada</span><input name="fecha" type="date"></label>
+          <label class="form-field"><span>Localización</span><input name="localizacion" placeholder="Bilbao, Portugalete..." maxlength="120"></label>
+          <label class="form-field form-field-full"><span>Cuéntame tu idea *</span><textarea name="mensaje" rows="6" placeholder="¿Qué tipo de fotografías buscas? ¿Para quién sería la sesión? ¿Tienes alguna idea o referencia?" required maxlength="3000"></textarea></label>
+        </div>
+
+        <label class="privacy-check">
+          <input type="checkbox" name="privacidad" required>
+          <span>He leído y acepto la <a href="privacidad.html" target="_blank" rel="noopener">política de privacidad</a> y el tratamiento de mis datos para gestionar esta solicitud. *</span>
+        </label>
+        <button class="contact-submit" type="submit">Enviar solicitud <span aria-hidden="true">↗</span></button>
+        <p class="form-small">Los campos marcados con * son obligatorios. No se realizará ninguna reserva hasta confirmar los detalles contigo.</p>
+        <div id="form-feedback" class="form-feedback" role="status" aria-live="polite"></div>
+        <div id="whatsapp-next" class="whatsapp-next" hidden>
+          <p>¡Solicitud enviada! Si quieres, también podemos continuar la conversación por WhatsApp.</p>
+          <a id="whatsapp-link" class="whatsapp-button" href="#" target="_blank" rel="noopener">Continuar por WhatsApp ↗</a>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="contact-footer">
+    <a class="wordmark" href="index.html">aantii<span>.jpg</span></a>
+    <p>Fotografía deportiva · Automoción · Retrato</p>
+    <a href="index.html">Volver al inicio ↑</a>
+  </footer>
+</body>
+</html>
