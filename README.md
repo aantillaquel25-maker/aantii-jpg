@@ -1,4 +1,4 @@
-# asier.jpg — portfolio fotográfico
+# aantii.jpg — portfolio fotográfico
 
 Primera versión de una web personal desarrollada con HTML, CSS y JavaScript vanilla.
 
